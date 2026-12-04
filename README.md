@@ -12,7 +12,6 @@ cool game dev guy coder
 
 <a href="mailto:yashu2663636@gmail.com"><img src="https://img.shields.io/badge/EMAIL-E4572E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://x.com/YashuSingh67584"><img src="https://img.shields.io/badge/X%20%28TWITTER%29-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></a>
-<a href="https://eneru-pi.vercel.app/"><img src="https://img.shields.io/badge/ENERU-LIVE%20PORTFOLIO-C79A5B?style=for-the-badge&labelColor=1B1310&logo=vercel&logoColor=C79A5B" alt="Eneru - live portfolio"></a>
 
 <br/>
 
@@ -32,9 +31,9 @@ cool game dev guy coder
 - **Learning** - Python, right now.
 - **Open to** - collaborating on coding projects.
 
-### Featured
+### Featured project
 
-**[Eneru](https://eneru-pi.vercel.app/)** - a cinematic design-studio portfolio: brass 3D hero, five case studies, a pinned horizontal gallery and a headset film that dives into a sphere of the work.
-
-Built in one shot from a single brief; the only section added afterwards was the headset film.
-[Live site](https://eneru-pi.vercel.app/) | [The skill behind it](https://github.com/yashu2733537/cinematic-websites)
+**[Cinematic Websites](https://github.com/yashu2733537/cinematic-websites)** - an open-source agent
+skill for building scroll-driven landing sites: procedural three.js hero, GSAP/ScrollTrigger scenes,
+a pinned horizontal gallery, an optional headset film, reduced-motion handling and a per-section
+mobile audit.
