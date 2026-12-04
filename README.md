@@ -12,11 +12,11 @@ cool game dev guy coder
 
 <a href="mailto:yashu2663636@gmail.com"><img src="https://img.shields.io/badge/EMAIL-E4572E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://x.com/YashuSingh67584"><img src="https://img.shields.io/badge/X%20%28TWITTER%29-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"></a>
-<a href="https://eneru-pi.vercel.app/"><img src="https://img.shields.io/badge/ENERU-LIVE%20PORTFOLIO-C79A5B?style=for-the-badge&logo=vercel&logoColor=1B1310" alt="Eneru - live portfolio"></a>
+<a href="https://eneru-pi.vercel.app/"><img src="https://img.shields.io/badge/ENERU-LIVE%20PORTFOLIO-C79A5B?style=for-the-badge&labelColor=1B1310&logo=vercel&logoColor=C79A5B" alt="Eneru - live portfolio"></a>
 
 <br/>
 
-<a href="https://github.com/yashu2733537/cinematic-websites"><img src="https://img.shields.io/badge/CINEMATIC%20WEBSITES-OPEN%20SOURCE-1B1310?style=for-the-badge&logo=github&logoColor=C79A5B" alt="Cinematic Websites skill"></a>
+<a href="https://github.com/yashu2733537/cinematic-websites"><img src="https://img.shields.io/badge/CINEMATIC%20WEBSITES-OPEN%20SOURCE-C79A5B?style=for-the-badge&labelColor=1B1310&logo=github&logoColor=C79A5B" alt="Cinematic Websites skill"></a>
 
 <br/><br/>
 
