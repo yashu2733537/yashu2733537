@@ -4,9 +4,7 @@
 
 cool game dev guy coder
 
-<img src="https://img.shields.io/badge/AI%2FML%20ENGINEER-FF6B00?style=for-the-badge&logo=python&logoColor=white" alt="AI/ML Engineer">
 <img src="https://img.shields.io/badge/FULL%20STACK%20DEVELOPER-4DD0E1?style=for-the-badge&logo=react&logoColor=0B2A3A" alt="Full Stack Developer">
-<img src="https://img.shields.io/badge/CS%20STUDENT-1565C0?style=for-the-badge&logo=googlescholar&logoColor=white" alt="CS Student">
 
 <br/>
 
